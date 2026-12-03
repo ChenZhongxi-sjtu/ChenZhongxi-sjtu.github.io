@@ -98,6 +98,11 @@
     scheduled = true;
     requestAnimationFrame(() => {
       scheduled = false;
+      // Wait for the initial React render before decorating the news list.
+      if (document.querySelector('body > div[style*="visibility:hidden"], body > div[style*="visibility: hidden"]')) {
+        applyUpdate();
+        return;
+      }
       linkPublicationTitles();
       decorateVenue();
       addAcceptanceNews();

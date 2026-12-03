@@ -115,5 +115,12 @@
 .affiliation-logo img { max-width:100%; max-height:80px; object-fit:contain; }
 .affiliation-name { font-weight:600; font-size:.875rem; line-height:1.4; min-height:2.45rem; color:var(--primary); }
 .affiliation-role { display:block; font-size:.8125rem; line-height:1.5; margin-top:.35rem; color:var(--text-secondary); }
-.dark .affiliation-logo img[src$="sjtu.svg"], .dark .affiliation-logo img[src$="sharpa.svg"] { filter:invert(1); }
+.dark .affiliation-logo img[src$="sharpa.svg"] { filter:invert(1); }
 @media(max-width:480px) { .affiliation-strip{gap:.75rem} .affiliation-name{font-size:.75rem;min-height:3.15rem} .affiliation-role{font-size:.75rem} .affiliation-logo{height:80px} .affiliation-logo img[src$="sharpa.svg"]{width:98px;height:auto} }
+
+.publication-report-venue { display:flex; align-items:center; flex-wrap:wrap; gap:.4rem .55rem; }
+.tech-report-badge { display:inline-flex; align-items:center; flex-shrink:0; padding:.2rem .6rem; border:1px solid #ead6b6; border-radius:999px; background:#fcf5e9; color:#8a5b20; font-size:.68rem; font-weight:650; letter-spacing:.045em; line-height:1.25; text-transform:uppercase; }
+.publication-report-meta { color:#64748b; font-size:.8rem; font-weight:400; line-height:1.5; }
+.dark .tech-report-badge { background:rgba(211,164,89,.12); border-color:rgba(223,183,121,.3); color:#e8c48c; }
+.dark .publication-report-meta { color:#a8b3c4; }
+.dark .affiliation-logo img[src$="sjtu-red.svg"] { background:#f8fafc; border-radius:50%; box-shadow:0 0 0 3px #f8fafc; }
