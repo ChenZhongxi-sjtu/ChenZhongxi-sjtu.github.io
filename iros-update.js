@@ -92,17 +92,6 @@
     });
   }
 
-  function updateFooter(root = document) {
-    root.querySelectorAll('footer p').forEach((paragraph) => {
-      if (!paragraph.textContent.trim().startsWith('Last updated') &&
-          !paragraph.textContent.trim().startsWith('最后更新')) return;
-      const updated = document.documentElement.dataset.locale === 'zh'
-        ? '最后更新：2026年8月17日'
-        : 'Last updated: August 17, 2026';
-      if (paragraph.textContent !== updated) paragraph.textContent = updated;
-    });
-  }
-
   let scheduled = false;
   function applyUpdate() {
     if (scheduled) return;
@@ -112,7 +101,6 @@
       linkPublicationTitles();
       decorateVenue();
       addAcceptanceNews();
-      updateFooter();
     });
   }
 
